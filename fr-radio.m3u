@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 radio="true" tvg-name="France Inter" group-title="Radio",France Inter
+https://stream.radiofrance.fr/franceinter/franceinter_hifi.m3u8
+#EXTINF:-1 radio="true" tvg-name="NRJ" group-title="Radio",NRJ
+https://streaming.nrjaudio.fm/oumvmk8fnozc
+#EXTINF:-1 radio="true" tvg-name="Europe 1" group-title="Radio",Europe 1
+https://europe1.lmn.fm/europe1.aac
+#EXTINF:-1 radio="true" tvg-name="Nostalgie" group-title="Radio",Nostalgie
+https://streaming.nrjaudio.fm/oug7girb92oc
+#EXTINF:-1 radio="true" tvg-name="Cherie FM" group-title="Radio",Cherie FM
+https://superradio.streamakaci.com/cheriefm1.mp3
