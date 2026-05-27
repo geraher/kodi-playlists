@@ -17,4 +17,5 @@ https://live.kwikmotion.com/sbrksajeddahradiolive/ksajeddahradio/chunks.m3u8
 https://partwota.cdn.mgmlcdn.com/omanrdoorg/omanrdo.stream_aac/chunklist.m3u8
 #EXTINF:-1 radio="true" tvg-name="Qatar Radio" group-title="Radio",Qatar Radio
 https://qmcconnect.qa/api/StreamServices/qr/chunks.m3u8
-
+#EXTINF:-1 radio="true" tvg-name="alidaa-alamazighia" group-title="Radio",alidaa-alamazighia
+https://cdn.live.easybroadcast.io/live/radio_amazigh/chunks.m3u8?token=BlKzy2vtvgsCkC-5uAQzCHXTb0Ezl3GgdiLlrr6Ry1g&expires=1779888712&token_path=%2Flive%2Fradio_amazigh
