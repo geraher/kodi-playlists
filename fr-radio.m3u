@@ -9,3 +9,7 @@ https://europe1.lmn.fm/europe1.aac
 https://streaming.nrjaudio.fm/oug7girb92oc
 #EXTINF:-1 radio="true" tvg-name="Cherie FM" group-title="Radio",Cherie FM
 https://superradio.streamakaci.com/cheriefm1.mp3
+#EXTINF:-1 radio="true" tvg-name="Rire et Chansons" group-title="Radio",Rire et Chansons
+https://streaming.nrjaudio.fm/oua8afw2dqao
+#EXTINF:-1 radio="true" tvg-name="ICI Radio Canada Première Quebec" group-title="Radio",ICI Radio Canada Première Quebec
+https://rcavliveaudio.akamaized.net/hls/live/2006953/P-2QQUE0_QUE/adaptive_192/chunklist_ao.m3u8
